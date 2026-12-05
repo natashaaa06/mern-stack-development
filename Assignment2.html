@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event Registration</title>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Annual College Fest 2026</h1>
+        <p>Join us for a day full of fun, creativity, and learning!</p>
+    </header>
+
+    <!-- Navigation Section -->
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#about">About Event</a> |
+        <a href="#schedule">Schedule</a> |
+        <a href="#registration">Registration</a>
+    </nav>
+
+    <main>
+
+        <!-- Home Section -->
+        <section id="home">
+            <h2>Welcome to College Fest 2026</h2>
+
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800"
+                 alt="College event and conference"
+                 width="500">
+
+            <p>
+                Our college is organizing its Annual Fest 2026.
+                Students can participate in different cultural,
+                technical, and creative activities.
+                Come and showcase your talent!
+            </p>
+        </section>
+
+        <!-- About Event Section -->
+        <section id="about">
+            <h2>About the Event</h2>
+
+            <p>
+                College Fest 2026 is a platform for students
+                to demonstrate their skills, creativity,
+                and teamwork through exciting competitions.
+            </p>
+
+            <h3>Activities Included</h3>
+
+            <ul>
+                <li>Dance Competition</li>
+                <li>Singing Competition</li>
+                <li>Coding Competition</li>
+                <li>Quiz Competition</li>
+                <li>Art and Drawing</li>
+                <li>Photography Competition</li>
+            </ul>
+        </section>
+
+        <!-- Schedule Section -->
+        <section id="schedule">
+            <h2>Event Schedule</h2>
+
+            <table border="1" cellpadding="10">
+                <tr>
+                    <th>Event Name</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Venue</th>
+                </tr>
+
+                <tr>
+                    <td>Dance Competition</td>
+                    <td>15 December 2026</td>
+                    <td>10:00 AM</td>
+                    <td>Main Auditorium</td>
+                </tr>
+
+                <tr>
+                    <td>Coding Competition</td>
+                    <td>15 December 2026</td>
+                    <td>11:30 AM</td>
+                    <td>Computer Lab</td>
+                </tr>
+
+                <tr>
+                    <td>Singing Competition</td>
+                    <td>15 December 2026</td>
+                    <td>1:00 PM</td>
+                    <td>Open Stage</td>
+                </tr>
+
+                <tr>
+                    <td>Quiz Competition</td>
+                    <td>15 December 2026</td>
+                    <td>2:30 PM</td>
+                    <td>Seminar Hall</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Registration Form -->
+        <section id="registration">
+            <h2>Student Registration Form</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" name="fullname"
+                       placeholder="Enter your full name" required>
+                <br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+                <br><br>
+
+                <label for="phone">Phone Number:</label><br>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Enter phone number" required>
+                <br><br>
+
+                <label>Gender:</label><br>
+
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+                <br><br>
+
+                <label for="course">Course/Department:</label><br>
+                <select id="course" name="course" required>
+                    <option value="">Select Department</option>
+                    <option value="BCA">BCA</option>
+                    <option value="BTech">B.Tech</option>
+                    <option value="BBA">BBA</option>
+                    <option value="BSc">B.Sc</option>
+                    <option value="MCA">MCA</option>
+                </select>
+                <br><br>
+
+                <label for="event">Select Event:</label><br>
+                <select id="event" name="event" required>
+                    <option value="">Choose an Event</option>
+                    <option value="Dance">Dance Competition</option>
+                    <option value="Singing">Singing Competition</option>
+                    <option value="Coding">Coding Competition</option>
+                    <option value="Quiz">Quiz Competition</option>
+                    <option value="Art">Art and Drawing</option>
+                </select>
+                <br><br>
+
+                <label for="message">Message/Comments:</label><br>
+                <textarea id="message" name="message"
+                          rows="5" cols="35"
+                          placeholder="Write your message here"></textarea>
+                <br><br>
+
+                <input type="submit" value="Submit Registration">
+                <input type="reset" value="Reset Form">
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 College Fest. All Rights Reserved.</p>
+        <p>Contact: collegefest@example.com</p>
+    </footer>
+
+</body>
+</html>
